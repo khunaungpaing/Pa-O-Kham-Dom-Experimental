@@ -10,7 +10,6 @@
    သင့် Windows သို့မဟုတ် macOS အတွက် Keyman ကို download လုပ်ပြီး install လုပ်ပါ။
 2. [Pa-O Kham Dom Experimental (.kmp)](https://github.com/khunaungpaing/Pa-O-Kham-Dom-Experimental/releases/download/v1.1/pa_o_kham_dom_v1.1.kmp) ကို
    download လုပ်ပြီး double-click နှိပ်ကာ **Install** လုပ်ပါ။
-   *(ယခင် v1.0 သွင်းထားသူများသည် ဤ v1.1 ကို သွင်းလိုက်ပါက ယခင် package font အဟောင်း အလိုအလျောက် ရှင်းလင်းသွားပါမည်)*
 3. [KhamThaton-Exp Fonts (.zip)](https://github.com/khunaungpaing/Pa-O-Kham-Dom-Experimental/releases/download/v1.1/KhamThaton-Exp-Fonts.zip) ကို download လုပ်ပြီး
    unzip ကာ `KhamThaton-Exp-Regular.ttf` နှင့် `KhamThaton-Exp-Bold.ttf` ကို install လုပ်ပါ။
 4. စာရိုက်မည့် application တွင် **Pa-O Kham Dom Experimental** keyboard ကိုရွေးကာ
