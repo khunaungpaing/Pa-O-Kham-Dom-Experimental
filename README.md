@@ -8,10 +8,11 @@
 
 1. Keyman မရှိသေးပါက [Keyman Download](https://keyman.com/en/downloads/) မှ
    သင့် Windows သို့မဟုတ် macOS အတွက် Keyman ကို download လုပ်ပြီး install လုပ်ပါ။
-2. [Pa-O Kham Dom Experimental (.kmp)](https://github.com/khunaungpaing/Pa-O-Kham-Dom-Experimental/releases/download/v1.0/pa_o_kham_dom_v1.0.kmp) ကို
-   download လုပ်ပါ။
-3. Download လုပ်ထားသော `pa_o_kham_dom_v1.0.kmp` ကို double-click လုပ်ပြီး Keyman
-   package window မှ **Install** ကိုနှိပ်ပါ။
+2. [Pa-O Kham Dom Experimental (.kmp)](https://github.com/khunaungpaing/Pa-O-Kham-Dom-Experimental/releases/download/v1.1/pa_o_kham_dom_v1.1.kmp) ကို
+   download လုပ်ပြီး double-click နှိပ်ကာ **Install** လုပ်ပါ။
+   *(ယခင် v1.0 သွင်းထားသူများသည် ဤ v1.1 ကို သွင်းလိုက်ပါက ယခင် package font အဟောင်း အလိုအလျောက် သန့်ရှင်းသွားပါမည်)*
+3. [KhamThaton-Exp Fonts (.zip)](https://github.com/khunaungpaing/Pa-O-Kham-Dom-Experimental/releases/download/v1.1/KhamThaton-Exp-Fonts.zip) ကို download လုပ်ပြီး
+   unzip ကာ `KhamThaton-Exp-Regular.ttf` နှင့် `KhamThaton-Exp-Bold.ttf` ကို install လုပ်ပါ။
 4. စာရိုက်မည့် application တွင် **Pa-O Kham Dom Experimental** keyboard ကိုရွေးကာ
    **KhamThaton-Exp** font ကိုရွေးပြီးပါက အသုံးပြုလို့ရပါပြီ။
 
@@ -68,11 +69,10 @@ KhamThaton-Exp font ကို အသုံးပြုနိုင်သော s
 ပုံသဏ္ဍာန်ကို မြင်ရမည်ဖြစ်သည်။ OpenType `ss01` ကို support ပေးသော software များတွင်
 သာ အစားထိုးယူထားသော မူရင်း glyph ပုံစံကို စစ်ဆေးရန် ဖွင့်နိုင်သည်။
 
-## Package တွင်ပါဝင်သောဖိုင်များ
+## Release တွင်ပါဝင်သောဖိုင်များ
 
-- `KhamThaton-Exp Regular` (`KhamThaton-Exp-Regular-0.2.ttf`)
-- `KhamThaton-Exp Bold` (`KhamThaton-Exp-Bold-0.2.ttf`)
-- Pa-O Kham Dom Experimental keyboard နှင့် on-screen keyboard
+- `pa_o_kham_dom_v1.1.kmp` — Pa-O Kham Dom Experimental keyboard နှင့် on-screen keyboard
+- `KhamThaton-Exp-Fonts.zip` — တွဲဖက်ဖောင့်များ (`KhamThaton-Exp-Regular.ttf`, `KhamThaton-Exp-Bold.ttf`, `OFL.txt`)
 - SIL Open Font License 1.1 (`OFL.txt`)
 
 ## သတိပြုရန်

@@ -22,7 +22,7 @@ c Base, Shift, AltGr, and multi-codepoint mappings are preserved from the
 c working pao_unicode.kmn supplied by the keyboard author.
 
 store(&VERSION) '17.0'
-store(&KEYBOARDVERSION) '1.0'
+store(&KEYBOARDVERSION) '1.1'
 store(&NAME) 'Pa-O Kham Dom Experimental'
 store(&COPYRIGHT) 'Copyright 2026 Khun Aung Paing'
 store(&TARGETS) 'windows macosx'

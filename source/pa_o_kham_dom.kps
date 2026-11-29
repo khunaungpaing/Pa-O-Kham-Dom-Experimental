@@ -48,30 +48,10 @@
       <CopyLocation>0</CopyLocation>
       <FileType>.htm</FileType>
     </File>
-    <File>
-      <Name>fonts\KhamThaton-Exp-Regular-0.2.ttf</Name>
-      <Description>KhamThaton-Exp Regular တွဲဖက်ဖောင့်</Description>
-      <CopyLocation>0</CopyLocation>
-      <FileType>.ttf</FileType>
-    </File>
-    <File>
-      <Name>fonts\KhamThaton-Exp-Bold-0.2.ttf</Name>
-      <Description>KhamThaton-Exp Bold တွဲဖက်ဖောင့်</Description>
-      <CopyLocation>0</CopyLocation>
-      <FileType>.ttf</FileType>
-    </File>
-    <File>
-      <Name>fonts\OFL.txt</Name>
-      <Description>KhamThaton-Exp ဖောင့်၏ SIL Open Font License 1.1</Description>
-      <CopyLocation>0</CopyLocation>
-      <FileType>.txt</FileType>
-    </File>
   </Files>
   <Keyboards>
     <Keyboard>
       <ID>pa_o_kham_dom</ID>
-      <OSKFont>fonts\KhamThaton-Exp-Regular-0.2.ttf</OSKFont>
-      <DisplayFont>fonts\KhamThaton-Exp-Regular-0.2.ttf</DisplayFont>
       <Languages>
         <Language ID="my">Burmese (Myanmar)</Language>
       </Languages>
